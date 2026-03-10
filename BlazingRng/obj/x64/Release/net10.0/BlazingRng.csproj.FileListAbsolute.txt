@@ -1,0 +1,11 @@
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\bin\x64\Release\net10.0\BlazingRng.deps.json
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\bin\x64\Release\net10.0\BlazingRng.dll
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\bin\x64\Release\net10.0\BlazingRng.pdb
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.AssemblyInfoInputs.cache
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.AssemblyInfo.cs
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.csproj.CoreCompileInputs.cache
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.dll
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\refint\BlazingRng.dll
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\BlazingRng.pdb
+C:\Users\nmjuk\Desktop\BlazingRNG\BlazingRng\obj\x64\Release\net10.0\ref\BlazingRng.dll
